@@ -1,0 +1,13 @@
+node_modules/
+data/
+.env
+.env.local
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+*.flag
+dist/
+
+opencode.json
+.agents/

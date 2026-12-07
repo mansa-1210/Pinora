@@ -1,0 +1,20 @@
+{
+  "name": "pinora",
+  "version": "1.0.0",
+  "description": "Pinora — a Pinterest-inspired visual inspiration and board-organization web app with AI Pin Understanding.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test",
+    "build": "node --check server/index.js && node --check server/app.js && echo build-ok"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  }
+}
